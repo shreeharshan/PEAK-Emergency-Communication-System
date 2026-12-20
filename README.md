@@ -36,5 +36,5 @@ It combines a **Kotlin/Jetpack Compose Android application**, **BLE GATT (NimBLE
 PEAK-Emergency-Communication-System/
 ├── android-app/      # Kotlin & Jetpack Compose Android Studio project source
 ├── assets/           # Schematics, prototype photos, FPGA diagrams & app screenshots
-├── docs/             # Project presentation (PDF)
+├── docs/             # Project presentation (PDF) 
 └── README.md
