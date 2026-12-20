@@ -68,7 +68,7 @@ PEAK-Emergency-Communication-System/
 
 ## Authors
 - **Shree Harshan K** — B.E. ECE, KCG College of Technology, Chennai
-- **Sharvesh S P**
-- **Yazh Thilipan N A**
+- **Sharvesh S P**  — B.E. ECE, KCG College of Technology, Chennai
+- **Yazh Thilipan N A**  — B.E. ECE, KCG College of Technology, Chennai
 
-*Guided by Dr. E. S. Selva Priya, Department of Electronics and Communication Engineering.*
+*Guided by Dr. E. S. Selva Priya, Department of Electronics and Communication Engineering, KCG College of Technology, Chennai*
