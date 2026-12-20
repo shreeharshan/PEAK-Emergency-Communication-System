@@ -38,3 +38,20 @@ PEAK-Emergency-Communication-System/
 ├── assets/           # Schematics, prototype photos, FPGA diagrams & app screenshots
 ├── docs/             # Project presentation (PDF) 
 └── README.md
+
+Architecture & Visuals
+Hardware Prototype & Transmitter Schematic
+Proposed FPGA Packet-Prioritization Pipeline
+Mobile App & Monitoring Dashboard
+Tech Stack
+Mobile App: Kotlin, Jetpack Compose, Android Studio
+Embedded & Wireless: ESP32-WROOM-32, BLE GATT (NimBLE), LoRa (Ebyte E22-900M30S / SPI)
+Security: AES-128-CBC, PKCS#7 padding, random per-message IV
+Backend & Dashboard: Python, FastAPI, WebSockets, Haversine formula
+FPGA / Digital Design: Verilog HDL, AMD/Xilinx Vivado (Nexys Video Artix-7)
+Authors
+Shree Harshan K — B.E. ECE, KCG College of Technology, Chennai
+Sharvesh S P
+Yazh Thilipan N A
+
+Guided by Dr. E. S. Selva Priya, Department of Electronics and Communication Engineering.
