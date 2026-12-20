@@ -36,22 +36,39 @@ It combines a **Kotlin/Jetpack Compose Android application**, **BLE GATT (NimBLE
 PEAK-Emergency-Communication-System/
 ├── android-app/      # Kotlin & Jetpack Compose Android Studio project source
 ├── assets/           # Schematics, prototype photos, FPGA diagrams & app screenshots
-├── docs/             # Project presentation (PDF) 
+├── docs/             # Project presentation (PDF)
 └── README.md
+```
 
-Architecture & Visuals
-Hardware Prototype & Transmitter Schematic
-Proposed FPGA Packet-Prioritization Pipeline
-Mobile App & Monitoring Dashboard
-Tech Stack
-Mobile App: Kotlin, Jetpack Compose, Android Studio
-Embedded & Wireless: ESP32-WROOM-32, BLE GATT (NimBLE), LoRa (Ebyte E22-900M30S / SPI)
-Security: AES-128-CBC, PKCS#7 padding, random per-message IV
-Backend & Dashboard: Python, FastAPI, WebSockets, Haversine formula
-FPGA / Digital Design: Verilog HDL, AMD/Xilinx Vivado (Nexys Video Artix-7)
-Authors
-Shree Harshan K — B.E. ECE, KCG College of Technology, Chennai
-Sharvesh S P
-Yazh Thilipan N A
+---
 
-Guided by Dr. E. S. Selva Priya, Department of Electronics and Communication Engineering.
+## Architecture & Visuals
+
+### Hardware Prototype & Transmitter Schematic
+![Transmitter Schematic](assets/Transmitter%20Schematic.png)
+![PEAK Prototype](assets/peak_prototype.png)
+
+### Proposed FPGA Packet-Prioritization Pipeline
+![FPGA Pipeline](assets/fpga_pipeline.png)
+
+### Mobile App & Monitoring Dashboard
+![Mobile App Dashboard](assets/Mobile%20app%20Dashboard.png)
+![Live Map Dashboard](assets/Dashboard%20Map.jpg)
+
+---
+
+## Tech Stack
+- **Mobile App:** Kotlin, Jetpack Compose, Android Studio
+- **Embedded & Wireless:** ESP32-WROOM-32, BLE GATT (NimBLE), LoRa (Ebyte E22-900M30S / SPI)
+- **Security:** AES-128-CBC, PKCS#7 padding, random per-message IV
+- **Backend & Dashboard:** Python, FastAPI, WebSockets, Haversine formula
+- **FPGA / Digital Design:** Verilog HDL, AMD/Xilinx Vivado (Nexys Video Artix-7)
+
+---
+
+## Authors
+- **Shree Harshan K** — B.E. ECE, KCG College of Technology, Chennai
+- **Sharvesh S P**
+- **Yazh Thilipan N A**
+
+*Guided by Dr. E. S. Selva Priya, Department of Electronics and Communication Engineering.*
