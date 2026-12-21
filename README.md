@@ -55,6 +55,10 @@ PEAK-Emergency-Communication-System/
 ![Mobile App Dashboard](assets/Mobile%20app%20Dashboard.png)
 ![Live Map Dashboard](assets/Dashboard%20Map.jpg)
 
+## Demo Video
+[Nexys Video Artix-7 Bench Test (12s)](https://drive.google.com/file/d/1VsqQ4a6Of8MgliqGHo02t2raxw3xeAwB/view?usp=drive_link) — *Hardware bench setup with external LoRa antenna; LED status during packet testing.*
+
+
 ---
 
 ## Tech Stack
